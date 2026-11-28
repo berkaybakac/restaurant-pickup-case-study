@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-labelledby="title description">
+  <title id="title">Monthly orders in 2026, excluding cancellations</title>
+  <desc id="description">Apr 669, May 1,178, Jun 1,499, Jul 2,111, Aug 2,603, Sep 2,344, Oct 2,914, Nov 2,357. April starts on the 20th and November ends on the 27th.</desc>
+  <rect width="800" height="300" fill="#ffffff" />
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="32" y="35" fill="#172423" font-size="24" font-weight="650" text-anchor="start">Orders by month</text>
+    <text x="32" y="60" fill="#455853" font-size="15" font-weight="400" text-anchor="start">2026  ·  Excludes cancelled orders</text>
+    <rect x="52" y="196.56" width="52" height="29.44" fill="#84beaf" />
+    <text x="78" y="187.56" fill="#172423" font-size="17" font-weight="600" text-anchor="middle">669</text>
+    <text x="78" y="250" fill="#172423" font-size="15" font-weight="400" text-anchor="middle">Apr*</text>
+    <rect x="144" y="174.17" width="52" height="51.83" fill="#187965" />
+    <text x="170" y="165.17" fill="#172423" font-size="17" font-weight="600" text-anchor="middle">1,178</text>
+    <text x="170" y="250" fill="#172423" font-size="15" font-weight="400" text-anchor="middle">May</text>
+    <rect x="236" y="160.04" width="52" height="65.96" fill="#187965" />
+    <text x="262" y="151.04" fill="#172423" font-size="17" font-weight="600" text-anchor="middle">1,499</text>
+    <text x="262" y="250" fill="#172423" font-size="15" font-weight="400" text-anchor="middle">Jun</text>
+    <rect x="328" y="133.12" width="52" height="92.88" fill="#187965" />
+    <text x="354" y="124.12" fill="#172423" font-size="17" font-weight="600" text-anchor="middle">2,111</text>
+    <text x="354" y="250" fill="#172423" font-size="15" font-weight="400" text-anchor="middle">Jul</text>
+    <rect x="420" y="111.47" width="52" height="114.53" fill="#187965" />
+    <text x="446" y="102.47" fill="#172423" font-size="17" font-weight="600" text-anchor="middle">2,603</text>
+    <text x="446" y="250" fill="#172423" font-size="15" font-weight="400" text-anchor="middle">Aug</text>
+    <rect x="512" y="122.86" width="52" height="103.14" fill="#187965" />
+    <text x="538" y="113.86" fill="#172423" font-size="17" font-weight="600" text-anchor="middle">2,344</text>
+    <text x="538" y="250" fill="#172423" font-size="15" font-weight="400" text-anchor="middle">Sep</text>
+    <rect x="604" y="97.78" width="52" height="128.22" fill="#187965" />
+    <text x="630" y="88.78" fill="#172423" font-size="17" font-weight="600" text-anchor="middle">2,914</text>
+    <text x="630" y="250" fill="#172423" font-size="15" font-weight="400" text-anchor="middle">Oct</text>
+    <rect x="696" y="122.29" width="52" height="103.71" fill="#84beaf" />
+    <text x="722" y="113.29" fill="#172423" font-size="17" font-weight="600" text-anchor="middle">2,357</text>
+    <text x="722" y="250" fill="#172423" font-size="15" font-weight="400" text-anchor="middle">Nov*</text>
+    <line x1="32" x2="768" y1="226" y2="226" stroke="#b1c4bf" />
+    <text x="32" y="282" fill="#455853" font-size="14" font-weight="400" text-anchor="start">* Partial months. April starts on the 20th and November ends on the 27th.</text>
+  </g>
+</svg>
