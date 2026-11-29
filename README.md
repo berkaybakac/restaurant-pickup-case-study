@@ -93,4 +93,4 @@ I work with restaurant staff and my employer on the counter workflow and own fie
 - [Design decisions and trade-offs](docs/decisions.md)
 - [Pi operations, field diagnostics and Windows releases](docs/operations.md)
 
-Other production work: [Turnstile](https://github.com/berkaybakac/turnstile-case-study) · [all projects](https://github.com/berkaybakac)
+Other production work: [Turnstile](https://github.com/berkaybakac/turnstile-case-study) · [Retail Price Checker](https://github.com/berkaybakac/retail-price-checker-case-study) · [all projects](https://github.com/berkaybakac)
